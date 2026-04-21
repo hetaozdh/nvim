@@ -17,8 +17,8 @@ opt.smartcase = true
 
 if vim.g.neovide then
   vim.o.guifont = "Maple Mono NF CN:h18"
-  -- vim.g.opacity = 0.95
-  -- vim.g.neovide_normal_opacity = 0.95
+  vim.g.opacity = 0.95
+  vim.g.neovide_normal_opacity = 0.95
   vim.g.neovide_window_blurred = true
   vim.g.neovide_scroll_animation_length = 0.3
   vim.g.neovide_theme = "dark"

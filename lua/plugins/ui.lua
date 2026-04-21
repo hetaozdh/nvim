@@ -1,14 +1,5 @@
 return {
   {
-    "catppuccin/nvim",
-    name = "catppuccin",
-    priority = 1001,
-    opts = function(_, opts)
-      opts.flavor = "mocha"
-      opts.integrations = { blink_cmp = true }
-    end,
-  },
-  {
     "dstein64/nvim-scrollview",
     event = "VeryLazy",
   },
