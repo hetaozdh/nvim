@@ -4,8 +4,8 @@
 
 local opt = vim.opt
 
-opt.tabstop = 2
-opt.shiftwidth = 2
+opt.tabstop = 4
+opt.shiftwidth = 4
 opt.expandtab = true
 opt.autoindent = true
 opt.wrap = false
@@ -14,6 +14,11 @@ opt.swapfile = false
 
 opt.ignorecase = true
 opt.smartcase = true
+
+vim.o.background = "dark"
+
+vim.opt.clipboard = "unnamedplus"
+vim.g.clipboard = "osc52"
 
 if vim.g.neovide then
   vim.o.guifont = "Maple Mono NF CN:h18"
